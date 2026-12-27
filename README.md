@@ -1,137 +1,84 @@
-<div align="center">
-
-<img src="assets/header.svg" width="100%" alt="Valentín De Gennaro · Desarrollador web full stack · Disponible para prácticas FCT"/>
-
-<br>
-
-<p>
-<a href="https://portafolio.valentindg.com"><img src="assets/btn/portafolio.svg" height="42" alt="Portafolio"/></a>&nbsp;
-<a href="https://cv.valentindg.com"><img src="assets/btn/cv.svg" height="42" alt="CV"/></a>&nbsp;
-<a href="https://www.linkedin.com/in/valentindg/"><img src="assets/btn/linkedin.svg" height="42" alt="LinkedIn"/></a>&nbsp;
-<a href="mailto:valentindegennaro@gmail.com"><img src="assets/btn/email.svg" height="42" alt="Email"/></a>&nbsp;
-<a href="https://valentindg.com"><img src="assets/btn/web.svg" height="42" alt="valentindg.com"/></a>
+<p align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/cabecera-oscuro.svg"><img src="assets/cabecera-claro.svg" width="100%" alt="Valentín De Gennaro, desarrollador web full stack"></picture>
 </p>
 
-</div>
+<p align="center">
+<a href="https://portafolio.valentindg.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn/portafolio-oscuro.svg"><img src="assets/btn/portafolio-claro.svg" height="42" alt="Portafolio"></picture></a>
+<a href="https://cv.valentindg.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn/cv-oscuro.svg"><img src="assets/btn/cv-claro.svg" height="42" alt="Currículum"></picture></a>
+<a href="https://www.linkedin.com/in/valentindg/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn/linkedin-oscuro.svg"><img src="assets/btn/linkedin-claro.svg" height="42" alt="LinkedIn"></picture></a>
+<a href="mailto:valentindegennaro@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn/email-oscuro.svg"><img src="assets/btn/email-claro.svg" height="42" alt="Email"></picture></a>
+<a href="https://valentindg.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn/web-oscuro.svg"><img src="assets/btn/web-claro.svg" height="42" alt="valentindg.com"></picture></a>
+</p>
 
-<br>
+Convierto procesos del día a día en herramientas útiles. Trabajo sobre todo el backend con PHP, Python y MySQL, y me interesan las APIs, la automatización y la IA que se ejecuta en local.
 
-<div align="center">
-<img src="assets/terminal.svg" width="88%" alt="Sobre mí: convierto procesos del día a día en herramientas útiles. Prácticas en Tuateam con Python y Flask, CFGS de DAM en CEAC. Me interesan el backend, las APIs, la IA local y la automatización. Busco prácticas FCT en Valencia."/>
-</div>
+- **Ahora:** estudio 2.º de Desarrollo de Aplicaciones Multiplataforma (DAM) en CEAC, Valencia.
+- **Experiencia:** prácticas en Tuateam (abril a junio de 2026), con [herramientas internas en Python y Flask](https://portafolio.valentindg.com/proyectos/tuateam-herramientas.html): transcripción de reuniones con una extensión de Chrome, verificación de correos y scraping.
+- **Busco:** prácticas FCT en Valencia. [Escríbeme](mailto:valentindegennaro@gmail.com).
 
-<br>
-
-### 🚀 Proyectos destacados
+## <picture><source media="(prefers-color-scheme: dark)" srcset="assets/iconos/proyectos-oscuro.svg"><img src="assets/iconos/proyectos-claro.svg" height="22" alt=""></picture> Proyectos destacados
 
 <table>
 <tr>
 <td width="50%" valign="top">
-
-<a href="https://portafolio.valentindg.com/proyectos/tinoprop-crm.html"><img src="https://portafolio.valentindg.com/assets/images/optimized/tinoprop-card.webp" alt="TinoProp CRM" width="100%"/></a>
-
-#### TinoProp CRM
-CRM inmobiliario **multi-tenant**: varias inmobiliarias comparten instalación viendo solo sus datos. 19 módulos, 7 roles jerárquicos, pipeline Kanban, matching demanda–oferta e i18n. **41 versiones.**
-
-`PHP 8` `MySQL` `Chart.js` `Multi-tenant`
-
-[Código](https://github.com/Valentindg2506/Tinoprop) · [Caso de estudio](https://portafolio.valentindg.com/proyectos/tinoprop-crm.html)
-
+<a href="https://portafolio.valentindg.com/proyectos/tinoprop-crm.html"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/proyectos/tinoprop-oscuro.webp"><img src="assets/proyectos/tinoprop-claro.webp" width="100%" alt="Panel principal de TinoProp"></picture></a>
+<h3>TinoProp</h3>
+<p>CRM inmobiliario <b>multi-tenant</b>: varias inmobiliarias comparten instalación y cada una ve solo sus datos. 19 módulos, 7 roles jerárquicos, pipeline Kanban y cruce entre demanda y oferta.</p>
+<p><code>PHP 8</code> <code>MySQL</code> <code>Chart.js</code></p>
+<p><a href="https://github.com/Valentindg2506/Tinoprop">Código</a> · <a href="https://portafolio.valentindg.com/proyectos/tinoprop-crm.html">Caso de estudio</a></p>
 </td>
 <td width="50%" valign="top">
-
-<a href="https://portafolio.valentindg.com/proyectos/roommanager.html"><img src="https://portafolio.valentindg.com/assets/images/optimized/rm-card.webp" alt="RoomManager" width="100%"/></a>
-
-#### RoomManager
-Gestión de alquiler por habitaciones: contratos y recibos en PDF, liquidaciones a propietarios con **firma digital**, suscripciones con **Stripe** y API REST de 33 endpoints.
-
-`PHP` `MySQL` `Stripe` `API REST`
-
-[Caso de estudio](https://portafolio.valentindg.com/proyectos/roommanager.html) · <sub>🔒 código privado</sub>
-
+<a href="https://portafolio.valentindg.com/proyectos/codepanel.html"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/proyectos/codepanel-oscuro.webp"><img src="assets/proyectos/codepanel-claro.webp" width="100%" alt="Panel principal de CodePanel"></picture></a>
+<h3>CodePanel</h3>
+<p>Espacio de trabajo para programadores: proyectos, clientes, tiempo y <b>rentabilidad</b> en una sola aplicación. En producción, con usuarios reales.</p>
+<p><code>PHP 8</code> <code>MySQL</code> <code>JavaScript</code> <code>PWA</code></p>
+<p><a href="https://codepanel.valentindg.com/">Abrir la app</a> · <a href="https://github.com/Valentindg2506/CodePanel-App">Código</a> · <a href="https://portafolio.valentindg.com/proyectos/codepanel.html">Caso de estudio</a></p>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-
-<a href="https://portafolio.valentindg.com/proyectos/inmocrm.html"><img src="https://portafolio.valentindg.com/assets/images/optimized/crm-card.webp" alt="InmoCRM" width="100%"/></a>
-
-#### InmoCRM
-CRM inmobiliario con **2FA TOTP implementado desde cero**, motor de matching entre demandas y cartera, facturación y auditoría de actividad. 14 módulos y 23 tablas.
-
-`PHP` `MySQL` `JavaScript` `TOTP`
-
-[Caso de estudio](https://portafolio.valentindg.com/proyectos/inmocrm.html) · <sub>🔒 código privado</sub>
-
+<a href="https://portafolio.valentindg.com/proyectos/localcoder.html"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/proyectos/localcoder-oscuro.webp"><img src="assets/proyectos/localcoder-claro.webp" width="100%" alt="Ilustración de la interfaz de LocalCoder"></picture></a>
+<h3>LocalCoder</h3>
+<p>IDE de escritorio con un asistente de <b>IA 100 % local</b>: editor Monaco, chat en streaming y un escáner de hardware que recomienda qué modelo usar.</p>
+<p><code>Rust</code> <code>Tauri</code> <code>TypeScript</code> <code>Ollama</code></p>
+<p><a href="https://github.com/Valentindg2506/LocalCoder">Código</a> · <a href="https://portafolio.valentindg.com/proyectos/localcoder.html">Caso de estudio</a></p>
 </td>
 <td width="50%" valign="top">
-
-<a href="https://portafolio.valentindg.com/proyectos/pint-league.html"><img src="https://portafolio.valentindg.com/assets/images/pint-league.svg" alt="Pint League" width="100%"/></a>
-
-#### Pint League · PWA en producción
-App social con rankings, logros y notificaciones push, reescrita en **PHP sin framework**: router, autenticación JWT con verificación de firma en tiempo constante y servicio Web Push hechos a mano.
-
-`PHP` `JWT` `Web Push` `PWA`
-
-[Caso de estudio](https://portafolio.valentindg.com/proyectos/pint-league.html) · <sub>🔒 código privado</sub>
-
+<a href="https://valentindg2506.github.io/astra-1/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/proyectos/astra-1-oscuro.webp"><img src="assets/proyectos/astra-1-claro.webp" width="100%" alt="Despegue de la lanzadera en ASTRA-1"></picture></a>
+<h3>ASTRA-1</h3>
+<p>Simulador de lanzamiento espacial en 3D que se pilota con <b>gestos, voz o teclado</b>. Usa modelos de la NASA y reconocimiento de manos en el propio navegador.</p>
+<p><code>JavaScript</code> <code>Three.js</code> <code>MediaPipe</code> <code>Web Speech</code></p>
+<p><a href="https://valentindg2506.github.io/astra-1/">Probar en Chrome</a> · <a href="https://github.com/Valentindg2506/astra-1">Código</a></p>
 </td>
 </tr>
 </table>
 
 <details>
-<summary><b>➕ Más proyectos con código público</b></summary>
+<summary><b>Más proyectos</b></summary>
 <br>
 
 | Proyecto | Qué hace | Stack |
 |---|---|---|
-| [**LocalCoder**](https://github.com/Valentindg2506/LocalCoder) | IDE de escritorio con asistente de IA 100 % local: editor Monaco, chat en streaming y escáner de hardware que recomienda modelo | Rust · Tauri 2 · React · TypeScript · Ollama |
-| [**BookingApp**](https://github.com/Valentindg2506/BookingApp) | Reservas conectadas a Meta Lead Ads: crea la sala de Google Meet, confirma por WhatsApp y programa recordatorios con cron | PHP · MySQL · Twilio · Webhooks |
-| [**Eurcontroller**](https://github.com/Valentindg2506/Eurcontroller) | PWA de finanzas personales con cola offline que sincroniza sola al recuperar la conexión | PHP · MySQL · PWA · Cache API |
-| [**AdminViews**](https://github.com/Valentindg2506/AdminViews) | Gestor de series y películas con autocompletado desde la API de TMDB | PHP · MySQL · API REST |
-
-👉 Los 38 proyectos, con su problema, arquitectura y decisiones técnicas, en el **[portafolio](https://portafolio.valentindg.com)**.
+| [**RoomManager**](https://portafolio.valentindg.com/proyectos/roommanager.html) | Gestión de alquiler por habitaciones: contratos y recibos en PDF, firma digital, suscripciones y API REST de 33 endpoints. Código privado | PHP · MySQL · Stripe |
+| [**Pint League**](https://portafolio.valentindg.com/proyectos/pint-league.html) | App social en producción con rankings, logros y notificaciones push, sin framework. Código privado | PHP · JWT · Web Push · PWA |
+| [**InmoCRM**](https://portafolio.valentindg.com/proyectos/inmocrm.html) | CRM inmobiliario con 2FA TOTP implementado desde cero, facturación y auditoría. Código privado | PHP · MySQL · JavaScript |
+| [**BookingApp**](https://github.com/Valentindg2506/BookingApp) | Reservas conectadas a Meta Lead Ads: crea la sala de Google Meet, confirma por WhatsApp y programa recordatorios | PHP · MySQL · Twilio |
+| [**Eurcontroller**](https://github.com/Valentindg2506/Eurcontroller) | Finanzas personales con cola offline que se sincroniza sola al recuperar la conexión | PHP · MySQL · PWA |
+| [**Clorofila**](https://valentindg2506.github.io/Clorofila/) | App accesible para el cuidado de plantas con control por voz | JavaScript |
+| [**AdminViews**](https://github.com/Valentindg2506/AdminViews) | Gestor de series y películas con autocompletado desde la API de TMDB | PHP · MySQL |
 
 </details>
 
-<br>
+Todos los proyectos, con su problema, arquitectura y decisiones técnicas, están en el [portafolio](https://portafolio.valentindg.com).
 
-### 🧰 Stack
+## <picture><source media="(prefers-color-scheme: dark)" srcset="assets/iconos/stack-oscuro.svg"><img src="assets/iconos/stack-claro.svg" height="22" alt=""></picture> Stack
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=php,laravel,python,flask,mysql,js,ts,react&perline=8&theme=dark" alt="PHP, Laravel, Python, Flask, MySQL, JavaScript, TypeScript, React"/><br>
-  <img src="https://skillicons.dev/icons?i=html,css,tailwind,bootstrap,linux,git,docker,vscode&perline=8&theme=dark" alt="HTML, CSS, Tailwind, Bootstrap, Linux, Git, Docker, VS Code"/>
-</p>
+| Área | Tecnologías |
+|---|---|
+| **Backend** | `PHP` `Laravel` `Python` `Flask` `MySQL` |
+| **Frontend** | `JavaScript` `TypeScript` `React` `HTML` `CSS` `Tailwind` `Bootstrap` |
+| **Herramientas** | `Linux` `Git` `Docker` `VS Code` |
 
-<br>
+## <picture><source media="(prefers-color-scheme: dark)" srcset="assets/iconos/actividad-oscuro.svg"><img src="assets/iconos/actividad-claro.svg" height="22" alt=""></picture> Actividad
 
-### 📈 Actividad
-
-<p align="center">
-  <img src="https://estadisticas-indol.vercel.app/api?username=Valentindg2506&show_icons=true&include_all_commits=true&count_private=true&theme=holi" height="165" alt="Estadísticas de GitHub" />
-  <img src="https://estadisticas-indol.vercel.app/api/top-langs/?username=Valentindg2506&layout=compact&theme=holi&langs_count=6" height="165" alt="Lenguajes más utilizados" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=Valentindg2506&locale=es&background=030314&border=e4e2e2&ring=ed533e&fire=ed533e&currStreakNum=ffffff&sideNums=D6E7FF&currStreakLabel=ed533e&sideLabels=5FABEE&dates=a19dab&stroke=2a2f45&border_radius=4.5" height="165" alt="Racha de contribuciones" />
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Valentindg2506/Valentindg2506/output/snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Valentindg2506/Valentindg2506/output/snake-light.svg">
-    <img alt="Serpiente comiéndose mis contribuciones" src="https://raw.githubusercontent.com/Valentindg2506/Valentindg2506/output/snake-dark.svg" width="100%">
-  </picture>
-</p>
-
-<br>
-
-<div align="center">
-
-<a href="mailto:valentindegennaro@gmail.com"><img src="assets/footer.svg" width="100%" alt="Gracias por pasar · ¡Hablemos! valentindegennaro@gmail.com"/></a>
-
-<sub>¿Prácticas o un proyecto en mente? Escríbeme a <a href="mailto:valentindegennaro@gmail.com">valentindegennaro@gmail.com</a> o por <a href="https://www.linkedin.com/in/valentindg/">LinkedIn</a>.</sub>
-
-<img src="https://komarev.com/ghpvc/?username=Valentindg2506&label=visitas%20al%20perfil&color=ed533e&style=flat-square&labelColor=1b1a20" alt="Visitas al perfil"/>
-
-</div>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Valentindg2506/Valentindg2506/output/snake-dark.svg"><img src="https://raw.githubusercontent.com/Valentindg2506/Valentindg2506/output/snake-light.svg" width="100%" alt="Mis contribuciones del último año en GitHub"></picture>
