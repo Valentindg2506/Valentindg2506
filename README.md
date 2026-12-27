@@ -12,9 +12,9 @@
 
 Convierto procesos del día a día en herramientas útiles. Trabajo sobre todo el backend con PHP, Python y MySQL, y me interesan las APIs, la automatización y la IA que se ejecuta en local.
 
-- **Ahora:** estudio 2.º de Desarrollo de Aplicaciones Multiplataforma (DAM) en CEAC, Valencia.
+- **Ahora:** estudio 2.º de Desarrollo de Aplicaciones Multiplataforma (DAM) en CEAC, Valencia, y en enero de 2027 empiezo las prácticas de empresa.
 - **Experiencia:** prácticas en Tuateam (abril a junio de 2026), con [herramientas internas en Python y Flask](https://portafolio.valentindg.com/proyectos/tuateam-herramientas.html): transcripción de reuniones con una extensión de Chrome, verificación de correos y scraping.
-- **Busco:** prácticas FCT en Valencia. [Escríbeme](mailto:valentindegennaro@gmail.com).
+- **Busco:** trabajo como desarrollador web en Valencia, backend o full stack. [Escríbeme](mailto:valentindegennaro@gmail.com).
 
 ## <picture><source media="(prefers-color-scheme: dark)" srcset="assets/iconos/proyectos-oscuro.svg"><img src="assets/iconos/proyectos-claro.svg" height="22" alt=""></picture> Proyectos destacados
 
